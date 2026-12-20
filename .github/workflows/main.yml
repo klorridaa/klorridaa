@@ -33,7 +33,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-        run: python3 scripts/generate_profile.py
+        run: |
+          git fetch origin main
+          git reset --hard FETCH_HEAD
+          python3 scripts/generate_profile.py
 
       - name: Validate SVG files
         run: |
@@ -54,7 +57,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase --autostash origin main
           git add README.md assets profile-data.json
           if git diff --cached --quiet; then
             echo "No generated changes"
@@ -64,12 +66,13 @@ jobs:
           git diff --cached --stat > /tmp/generated.diff
           git commit -m "chore(profile): refresh animated assets"
           for attempt in 1 2 3; do
-            if git push origin main; then
+            if git push origin HEAD:main; then
               exit 0
             fi
             if [ "$attempt" -lt 3 ]; then
               echo "Push rejected; rebasing on origin/main and retrying ($attempt/3)"
-              git pull --rebase --autostash origin main
+              git fetch origin main
+              git rebase FETCH_HEAD
             fi
           done
           echo "Failed to push generated assets after 3 attempts"
