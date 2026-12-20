@@ -44,6 +44,9 @@ jobs:
               ET.parse(p)
               text=p.read_text()
               assert 'http://' not in text.replace('http://www.w3.org/2000/svg', '') and 'https://' not in text
+              assert not any(marker in text for marker in ('<<<<<<<', '=======', '>>>>>>>' ))
+              assert '<script' not in text and '<foreignObject' not in text
+              assert p.stat().st_size > 0
               print(f'valid: {p} ({p.stat().st_size} bytes)')
           PY
 
