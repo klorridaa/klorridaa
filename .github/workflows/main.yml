@@ -43,7 +43,7 @@ jobs:
           for p in sorted(Path('assets').glob('*.svg')):
               ET.parse(p)
               text=p.read_text()
-              assert 'http://' not in text and 'https://' not in text
+              assert 'http://' not in text.replace('http://www.w3.org/2000/svg', '') and 'https://' not in text
               print(f'valid: {p} ({p.stat().st_size} bytes)')
           PY
 
