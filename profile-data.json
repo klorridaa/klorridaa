@@ -2,6 +2,15 @@
   "login": "klorridaa",
   "repos": [
     {
+      "name": "CTF-Writeups",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "isArchived": false
+    },
+    {
       "name": "klorridaa",
       "stargazerCount": 0,
       "forkCount": 0,
@@ -87,13 +96,6 @@
       "primaryLanguage": {
         "name": "HTML"
       },
-      "isArchived": false
-    },
-    {
-      "name": "CTF-Writeups",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": null,
       "isArchived": false
     },
     {
@@ -1424,7 +1426,7 @@
     {
       "date": "2026-05-09",
       "contributionCount": 15,
-      "contributionLevel": "THIRD_QUARTILE",
+      "contributionLevel": "SECOND_QUARTILE",
       "weekday": 6
     },
     {
@@ -1472,7 +1474,7 @@
     {
       "date": "2026-05-17",
       "contributionCount": 17,
-      "contributionLevel": "THIRD_QUARTILE",
+      "contributionLevel": "SECOND_QUARTILE",
       "weekday": 0
     },
     {
@@ -2528,7 +2530,7 @@
     {
       "date": "2026-11-09",
       "contributionCount": 8,
-      "contributionLevel": "SECOND_QUARTILE",
+      "contributionLevel": "FIRST_QUARTILE",
       "weekday": 1
     },
     {
@@ -2773,17 +2775,17 @@
     },
     {
       "date": "2026-12-20",
-      "contributionCount": 29,
+      "contributionCount": 34,
       "contributionLevel": "FOURTH_QUARTILE",
       "weekday": 0
     }
   ],
   "stars": 3,
   "languages": {
-    "Python": 5,
+    "Python": 6,
     "TypeScript": 21,
     "Rust": 1,
-    "Other": 10,
+    "Other": 9,
     "CSS": 3,
     "Astro": 4,
     "HTML": 15,
@@ -2792,8 +2794,8 @@
     "PHP": 1,
     "MDX": 1
   },
-  "total_commits": 215,
+  "total_commits": 220,
   "total_pr": 1,
   "total_issues": 0,
-  "total_contributions": 238
+  "total_contributions": 243
 }
