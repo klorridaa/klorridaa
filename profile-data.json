@@ -5,9 +5,7 @@
       "name": "CTFd-Chall",
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": {
-        "name": "Python"
-      },
+      "primaryLanguage": null,
       "isArchived": false
     },
     {
@@ -2796,17 +2794,17 @@
     },
     {
       "date": "2026-12-22",
-      "contributionCount": 0,
-      "contributionLevel": "NONE",
+      "contributionCount": 4,
+      "contributionLevel": "FIRST_QUARTILE",
       "weekday": 2
     }
   ],
   "stars": 3,
   "languages": {
-    "Python": 7,
+    "Other": 10,
+    "Python": 6,
     "TypeScript": 21,
     "Rust": 1,
-    "Other": 9,
     "CSS": 3,
     "Astro": 4,
     "HTML": 15,
@@ -2815,8 +2813,8 @@
     "PHP": 1,
     "MDX": 1
   },
-  "total_commits": 225,
+  "total_commits": 229,
   "total_pr": 1,
   "total_issues": 0,
-  "total_contributions": 249
+  "total_contributions": 253
 }
