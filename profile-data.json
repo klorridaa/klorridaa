@@ -2,6 +2,15 @@
   "login": "klorridaa",
   "repos": [
     {
+      "name": "walkie",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "isArchived": false
+    },
+    {
       "name": "local-wa-bot",
       "stargazerCount": 0,
       "forkCount": 0,
@@ -124,13 +133,6 @@
       "isArchived": false
     },
     {
-      "name": "firepos",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": null,
-      "isArchived": false
-    },
-    {
       "name": "Minecraft-Server",
       "stargazerCount": 0,
       "forkCount": 0,
@@ -152,24 +154,6 @@
       "forkCount": 0,
       "primaryLanguage": {
         "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "Personal-Portfolio",
-      "stargazerCount": 1,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "fachri.github.io",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "Astro"
       },
       "isArchived": false
     },
@@ -196,157 +180,6 @@
       "stargazerCount": 0,
       "forkCount": 0,
       "primaryLanguage": null,
-      "isArchived": false
-    },
-    {
-      "name": "Personal-branding",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "efii",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "IKNA",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "mija",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "devita",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "nisyaa",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "contoh-login",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "ilmann",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "elzharrrr",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "diassss",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "budiono-siregar",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "musicapp",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "project-masslearn",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": null,
-      "isArchived": false
-    },
-    {
-      "name": "curhat",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "ctf-platform-next",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "v6-nextjs-ctf",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "ctf-nextjs",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
       "isArchived": false
     },
     {
@@ -380,24 +213,6 @@
       "forkCount": 0,
       "primaryLanguage": {
         "name": "TypeScript"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "Flowers",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "CSS"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "I-Love-You",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "JavaScript"
       },
       "isArchived": false
     },
@@ -560,50 +375,9 @@
         "name": "HTML"
       },
       "isArchived": false
-    },
-    {
-      "name": "test",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": null,
-      "isArchived": false
-    },
-    {
-      "name": "starlight",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "MDX"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "hehe",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": null,
-      "isArchived": false
-    },
-    {
-      "name": "Komentar",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "HTML"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "content-ops-starter",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
-      },
-      "isArchived": false
     }
   ],
-  "total_repos": 69,
+  "total_repos": 43,
   "days": [
     {
       "date": "2025-12-21",
@@ -733,8 +507,8 @@
     },
     {
       "date": "2026-01-11",
-      "contributionCount": 3,
-      "contributionLevel": "FIRST_QUARTILE",
+      "contributionCount": 0,
+      "contributionLevel": "NONE",
       "weekday": 0
     },
     {
@@ -1459,7 +1233,7 @@
     },
     {
       "date": "2026-05-12",
-      "contributionCount": 5,
+      "contributionCount": 4,
       "contributionLevel": "FIRST_QUARTILE",
       "weekday": 2
     },
@@ -1717,8 +1491,8 @@
     },
     {
       "date": "2026-06-24",
-      "contributionCount": 1,
-      "contributionLevel": "FIRST_QUARTILE",
+      "contributionCount": 0,
+      "contributionLevel": "NONE",
       "weekday": 3
     },
     {
@@ -1879,8 +1653,8 @@
     },
     {
       "date": "2026-07-21",
-      "contributionCount": 1,
-      "contributionLevel": "FIRST_QUARTILE",
+      "contributionCount": 0,
+      "contributionLevel": "NONE",
       "weekday": 2
     },
     {
@@ -2389,8 +2163,8 @@
     },
     {
       "date": "2026-10-14",
-      "contributionCount": 9,
-      "contributionLevel": "SECOND_QUARTILE",
+      "contributionCount": 8,
+      "contributionLevel": "FIRST_QUARTILE",
       "weekday": 3
     },
     {
@@ -2557,7 +2331,7 @@
     },
     {
       "date": "2026-11-11",
-      "contributionCount": 2,
+      "contributionCount": 1,
       "contributionLevel": "FIRST_QUARTILE",
       "weekday": 3
     },
@@ -2815,27 +2589,26 @@
     },
     {
       "date": "2026-12-24",
-      "contributionCount": 0,
-      "contributionLevel": "NONE",
+      "contributionCount": 2,
+      "contributionLevel": "FIRST_QUARTILE",
       "weekday": 4
     }
   ],
-  "stars": 3,
+  "stars": 2,
   "languages": {
-    "JavaScript": 6,
-    "Other": 10,
+    "TypeScript": 14,
+    "JavaScript": 5,
+    "Other": 6,
     "Python": 6,
-    "TypeScript": 21,
     "Rust": 1,
-    "CSS": 3,
-    "Astro": 4,
-    "HTML": 15,
+    "CSS": 2,
+    "Astro": 3,
+    "HTML": 4,
     "Go": 1,
-    "PHP": 1,
-    "MDX": 1
+    "PHP": 1
   },
   "total_commits": 229,
   "total_pr": 1,
   "total_issues": 0,
-  "total_contributions": 254
+  "total_contributions": 248
 }
