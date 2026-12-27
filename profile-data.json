@@ -2,6 +2,33 @@
   "login": "klorridaa",
   "repos": [
     {
+      "name": "portofolio",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "CSS"
+      },
+      "isArchived": false
+    },
+    {
+      "name": "hack-kloridaa",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "isArchived": false
+    },
+    {
+      "name": "landing-hack",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "CSS"
+      },
+      "isArchived": false
+    },
+    {
       "name": "cloudflare",
       "stargazerCount": 0,
       "forkCount": 0,
@@ -111,15 +138,6 @@
       "forkCount": 0,
       "primaryLanguage": {
         "name": "Astro"
-      },
-      "isArchived": false
-    },
-    {
-      "name": "portofolio",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "TypeScript"
       },
       "isArchived": false
     },
@@ -386,7 +404,7 @@
       "isArchived": false
     }
   ],
-  "total_repos": 44,
+  "total_repos": 46,
   "days": [
     {
       "date": "2025-12-28",
@@ -2574,27 +2592,27 @@
     },
     {
       "date": "2026-12-27",
-      "contributionCount": 2,
+      "contributionCount": 7,
       "contributionLevel": "FIRST_QUARTILE",
       "weekday": 0
     }
   ],
   "stars": 2,
   "languages": {
+    "CSS": 4,
+    "Python": 7,
     "Shell": 1,
-    "TypeScript": 14,
+    "TypeScript": 13,
     "JavaScript": 5,
     "Other": 6,
-    "Python": 6,
     "Rust": 1,
-    "CSS": 2,
     "Astro": 3,
     "HTML": 4,
     "Go": 1,
     "PHP": 1
   },
-  "total_commits": 231,
+  "total_commits": 234,
   "total_pr": 1,
   "total_issues": 0,
-  "total_contributions": 251
+  "total_contributions": 256
 }
